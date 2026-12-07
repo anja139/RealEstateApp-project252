@@ -35,6 +35,7 @@ import androidx.navigation.compose.rememberNavController
 import com.example.project252.MainActivity
 import com.example.project252.R
 import com.example.project252.feature.home.MainScreen
+import com.example.project252.feature.profile.ProfileScreen
 import com.example.project252.feature.splash.SplashScreen
 
 @Composable
@@ -70,6 +71,11 @@ fun AppNav() {
                     })
                 }
                 composable (route = Screen.Home.route ) { MainScreen() }
+                composable ( route = Screen.Profile.route ){
+                    ProfileScreen(navController)
+                }
+
+
             }
 
             if (showBottomBar) {
